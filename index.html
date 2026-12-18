@@ -1,0 +1,328 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><base href="./"><title>Jacque Hanlon</title><link rel="icon" type="image/svg+xml" href="logo/jh-black.svg">
+<style>
+*{box-sizing:border-box}body{margin:auto;width:90%;max-width:1540px;background:#faf9f6;color:#191918;font:1rem Arial,sans-serif}header,nav,header a,section,aside,footer,button{display:flex;align-items:center}header,section,footer{justify-content:space-between}header{padding:10px 0;border-bottom:1px solid #cdcdc8}a{color:inherit;text-decoration:none}header>a{font-weight:700;font-size:1.55rem;letter-spacing:-.06em;gap:11px}svg{color:#244cda}nav{gap:36px}nav a{padding:6px 0;border-bottom:2px solid transparent}a.active,nav a:hover{border-color:#244cda}section{margin:clamp(42px,5.4vw,92px) 0 36px;align-items:flex-end}h1{font-size:clamp(3rem,7.5vw,8rem);letter-spacing:-.075em;line-height:1;margin:0;font-weight:500}i{font-family:Georgia,serif;letter-spacing:-.065em}p{color:#555550;line-height:1.6;font-size:1.14rem;margin:18px 0 0}aside{gap:6px}button{background:none;border:0;font:inherit;cursor:pointer;color:inherit;padding:10px;border-radius:50px}button:hover{background:#eee}button.on{background:#20201e;color:white}button svg{color:inherit;width:20px;height:20px}main{display:grid;grid-template-columns:1fr 1fr;gap:52px 2.1vw}figure{margin:0;overflow:hidden;border-radius:12px;background:#e9e8e3}img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover;transition:transform .55s}main a:hover img{transform:scale(1.035)}h2{font-size:clamp(1.35rem,2vw,2rem);font-weight:500;letter-spacing:-.045em;margin:17px 0 6px}span,small{color:#63635f;font-size:.96rem}footer{border-top:1px solid #ccc;margin:70px 0 24px;padding-top:20px}footer a:hover,main a:hover h2{color:#244cda}.list{display:block}.list a{display:flex;align-items:center;gap:24px;border-top:1px solid #ccc;padding:18px 0}.list figure{width:21%}.list h2{margin:0 0 6px}article{max-width:980px;margin:60px auto}article img{border-radius:12px;margin:34px 0 10px}article p{max-width:680px;font-size:1.3rem;color:#333}article h1{font-size:clamp(3rem,6vw,6rem)}article a,footer button{text-decoration:underline;text-underline-offset:5px}article button,dialog button.save{background:#222;color:white;padding:13px 22px;margin:20px 0}dialog{width:min(92%,500px);border:0;padding:30px;border-radius:14px}dialog::backdrop{background:#0007}input,textarea,select{display:block;width:100%;font:inherit;margin:6px 0 16px;padding:9px;border:1px solid #bbb;border-radius:5px}textarea{height:125px}dialog div{display:flex;justify-content:space-between}output{color:#a42}
+@media(max-width:700px){header>a{font-size:1.15rem;gap:5px}nav{gap:17px}section{display:block;margin:38px 0 16px}aside{margin-top:15px}main{grid-template-columns:1fr;gap:32px}p{font-size:1rem}h1{font-size:12vw}.list a{gap:12px}.list figure{width:29%;flex-shrink:0}.list img{aspect-ratio:1}footer{flex-wrap:wrap;gap:18px}}
+ 
+.hero{display:grid;grid-template-columns:24% 36% 40%;position:relative;align-items:center;overflow:hidden;margin-top:20px;border-radius:16px;background:linear-gradient(110deg,#bbc6d6,#e5ebf3 32%,#dbe5ef 64%,#b6c0d0)}
+.hero>div:first-child{grid-column:2;grid-row:1;position:relative;z-index:1;padding:28px 0 28px 5%}
+.hero .portrait-frame{grid-area:1/1;position:relative;align-self:stretch;min-height:clamp(270px,29vw,390px)}
+.hero .headshot,.hero .rowing{position:absolute;top:0;height:100%;object-fit:cover}
+.hero .headshot{left:0;width:100%;object-position:50% 12%;mask-image:linear-gradient(90deg,#000 76%,transparent)}
+.hero .rowing{right:0;width:45%;object-position:62% 52%;mask-image:linear-gradient(90deg,transparent 6%,#000 43%)}
+.hero h1{font-size:clamp(2rem,4.65vw,5rem);letter-spacing:-.068em;overflow-wrap:anywhere}
+.hero p{color:#303944;font-size:clamp(1rem,1.4vw,1.32rem);line-height:1.45;text-wrap:balance;margin:16px 0 24px}
+.hero-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.hero-links a,.more{background:#244cda;color:white;border:0;padding:13px 20px;border-radius:40px;font-weight:600}
+.hero-links a:hover,.more:hover{background:#1838ab}
+.hero-links a:focus-visible,.more:focus-visible{outline:3px solid #142752;outline-offset:4px}
+.skills{display:flex;align-items:center;gap:6%;margin-top:48px;border-bottom:1px solid #ccc;padding-bottom:42px}
+section h2{font-size:clamp(2.3rem,4.4vw,5rem);margin:0;letter-spacing:-.06em}
+.skills ul{flex:1;display:grid;grid-template-columns:repeat(6,1fr);gap:20px 8px;list-style:none;margin:0;padding:0}
+@font-face{font-family:'Plus Jakarta Sans';src:url('skills.woff2') format('woff2');font-weight:600;font-display:swap}
+.skills li{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:600;letter-spacing:-.015em;line-height:1.4;text-align:center;font-size:.95rem;overflow-wrap:anywhere}
+.skills img,.skills b{display:grid;place-items:center;width:58px;height:58px;object-fit:contain;margin:0 auto 14px}
+.skills b{background:#e4e9fb;color:#244cda;border-radius:50%;font-size:1.4rem}
+.more{display:inline-block;max-width:100%;text-align:center;text-wrap:balance;margin:14px 0 4px}
+@media(max-width:500px){.skills li{font-size:.875rem}.skills img{width:46px;height:46px}}
+@media(max-width:800px){.skills{display:block;margin-top:32px;padding-bottom:26px}.skills ul{margin-top:16px;grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){
+.hero{display:flex;flex-direction:column;align-items:stretch;background:#e5ebf3}
+.hero .rowing{position:relative;width:100%;height:clamp(176px,45vw,300px);object-position:60% 58%;mask-image:none;order:-1}
+.hero .portrait-frame{position:absolute;left:5%;top:clamp(176px,45vw,300px);transform:translateY(-65%);min-height:0;width:clamp(88px,19vw,136px);aspect-ratio:1;border:4px solid #e5ebf3;border-radius:50%;overflow:hidden}
+.hero .headshot{mask-image:none}
+.hero>div:first-child{padding:clamp(40px,8vw,60px) 5% 26px}
+.hero h1{font-size:clamp(2.3rem,7vw,3.5rem)}
+.hero p{margin:10px 0 18px;max-width:33em;text-wrap:pretty}
+}
+
+
+
+.reel{min-width:0;flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.track{display:flex;width:max-content;animation:travel var(--speed) linear infinite}
+.skills .track ul{display:flex;gap:0;margin:0;flex:none}
+.track li{width:clamp(130px,15vw,260px)}
+@keyframes travel{to{transform:translateX(-50%)}}
+.pdf{max-width:760px;margin:50px auto}
+.pdf section,.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.pdf section{margin:0 0 24px}
+.download{background:#244cda;color:white;border-radius:40px;padding:14px 22px}
+.pdf img{box-sizing:border-box;width:100%;height:auto;aspect-ratio:auto;border:1px solid #ddd;border-radius:12px;margin-top:18px;background:white}
+.pdf button{border:1px solid #aaa;padding:13px 17px}
+
+@media(max-width:600px){}
+footer{display:grid;grid-template-columns:1.15fr .65fr 1fr 1fr;align-items:start;gap:32px;padding:42px 0 18px}
+footer h3{font-size:.875rem;color:#555550;margin:0 0 14px}
+footer a{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;padding:6px 0;line-height:1.35}
+footer .identity>a:first-child{font-size:1.65rem;font-weight:700;letter-spacing:-.055em;padding:0}
+footer .resume-link{margin-top:14px;color:#244cda;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:1000px){footer{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){footer{grid-template-columns:1fr 1.6fr;gap:26px 14px;padding-top:30px}footer .identity,footer .contact{grid-column:1/-1}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) min(34%,340px);align-items:center;gap:8%;padding:0 6% clamp(36px,5vw,72px);border-bottom:1px solid #ccc}
+.intro img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:14px}
+.intro p{max-width:58ch;color:#393c40;white-space:pre-line}
+.intro .more{margin-top:22px}
+@media(max-width:700px){.intro{grid-template-columns:1fr;padding:0 0 34px;gap:22px}.intro img{grid-row:1;width:min(100%,340px);justify-self:center;aspect-ratio:auto}}
+main.featured{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){main.featured{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){main.featured{grid-template-columns:1fr}}
+.list a[href="keyboard/"] img{object-fit:contain}
+main a[href="machine/"] figure{background:#ecebe7}
+main a[href="machine/"] img{object-fit:contain}
+article .machine-image{width:min(100%,650px);height:auto;aspect-ratio:auto;object-fit:contain;margin:30px auto 10px}
+article .machine-caption{display:block;text-align:center}
+article .machine-electronics{margin:38px 0 0}
+article .machine-electronics h2{margin-bottom:12px}
+article .keyboard-detail h2{margin-top:38px}
+article .keyboard-detail img{width:min(100%,850px);height:auto;aspect-ratio:auto;margin:30px auto 10px}
+article .machine-demo{margin:44px 0 0}
+article .machine-demo video{display:block;width:100%;max-width:500px;max-height:78vh;aspect-ratio:9/16;object-fit:contain;background:#181818;border-radius:12px;margin:28px auto 10px}
+header{position:sticky;top:0;z-index:100;background:#faf9f6;box-shadow:0 -1px 0 #faf9f6;isolation:isolate}
+header::before{content:"";position:absolute;inset:0 -5.556%;background:#faf9f6;z-index:-1;border-bottom:1px solid #cdcdc8;pointer-events:none}
+
+.site-mark{display:block;mix-blend-mode:multiply;width:44px;height:44px;object-fit:contain;flex:none}
+#menu-open{display:none}
+#menu-open,#menu-close{width:44px;height:44px;justify-content:center;padding:0}
+#menu-open svg,#menu-close svg{color:inherit;width:25px;height:25px}
+#mobile-panel{position:fixed;inset:0 0 0 auto;margin:0;width:min(84vw,330px);max-width:none;height:100%;height:100dvh;max-height:none;border-radius:0;padding:6px 24px 32px;background:#faf9f6;color:#191918;box-shadow:-10px 0 42px #10182921}
+#mobile-panel::backdrop{background:rgba(15,23,38,.42)}
+#mobile-panel div{align-items:center;font-weight:600;letter-spacing:-.03em;font-size:1.15rem;padding-bottom:6px;border-bottom:1px solid #cdcdc8}
+#mobile-panel nav{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;margin-top:18px}
+#mobile-panel a{padding:17px 0;font-size:1.22rem;border:0;border-bottom:1px solid #deded9}
+#mobile-panel a.active{color:#244cda;font-weight:600}
+html:has(#mobile-panel[open]){overflow:hidden}
+@media(max-width:700px){header{padding:6px 0}header>nav{display:none}#menu-open{display:flex}.site-mark{width:36px;height:36px}}
+@media(prefers-reduced-motion:no-preference){#mobile-panel[open]{animation:slide-panel .2s ease-out}}
+@keyframes slide-panel{from{transform:translateX(100%)}to{transform:translateX(0)}}
+.technical{display:block;margin-bottom:0;border-top:1px solid #cdcdc8;padding-top:clamp(34px,4vw,64px)}
+.technical h2{margin:0 0 clamp(24px,3vw,42px)}
+.skill-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,1.65vw,26px)}
+.skill-groups>div{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(24px,2.6vw,44px);background:linear-gradient(130deg,#edf2fc,#f3f5f9);border:1px solid #d8dfef;border-radius:18px}
+.skill-groups svg{width:48px;height:48px;display:block;color:#244cda;margin-bottom:22px}
+.skill-groups h3{margin:0;font-size:clamp(1.5rem,2.1vw,2.15rem);font-weight:500;letter-spacing:-.045em;line-height:1.15;text-wrap:balance}
+.skill-groups p{color:#363f52;font-size:clamp(1rem,1.2vw,1.15rem);line-height:1.55;margin:14px 0 26px;max-width:55ch;text-wrap:pretty}
+.skill-groups ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:auto 0 0;padding:0}
+.skill-groups li{padding:7px 12px;border-radius:30px;background:#fff;border:1px solid #d9e0ef;color:#23375c;font:600 .875rem/1.35 'Plus Jakarta Sans',system-ui,sans-serif}
+@media(max-width:760px){.skill-groups{grid-template-columns:1fr}.skill-groups>div{padding:22px}.skill-groups svg{width:40px;height:40px;margin-bottom:16px}}
+
+.thermal-pair{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:1fr 1fr;aspect-ratio:1.55;overflow:hidden;background:white;border-radius:12px}
+.thermal-pair img{width:100%;height:100%;min-height:0;min-width:0;aspect-ratio:auto;margin:0;border-radius:0;object-fit:cover;object-position:center 48%}
+.thermal-pair img:first-child{object-fit:contain}
+.list .thermal-pair img:first-child{display:none}
+.list .thermal-pair{display:block}
+article .thermal-pair{max-width:760px;margin:32px auto 12px;aspect-ratio:1.3}
+.thermal-study h2{margin-top:38px}
+.thermal-study .thermal-model{display:grid;grid-template-columns:1fr 26%;gap:6%;align-items:center;margin-top:32px}
+.thermal-model img,.thermal-study .results-chart{aspect-ratio:auto;height:auto;margin:0}
+.thermal-model h2{margin-top:0}
+.thermal-study .results-chart{max-width:780px;margin:24px auto 36px}
+.thermal-study .machine-caption{line-height:1.5}
+@media(max-width:640px){.thermal-study .thermal-model{display:block}.thermal-model img{width:58%;max-width:220px;margin:24px auto}.thermal-study h1{font-size:clamp(2.35rem,11vw,3rem)}}
+
+.statics-study .statics-cover{width:100%;height:auto;aspect-ratio:auto;margin:30px 0}
+.statics-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:32px 0}
+.statics-gallery figure{margin:0;overflow:hidden;background:transparent}
+.statics-gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;margin:0;border-radius:12px}
+.statics-gallery figcaption{font-size:.95rem;color:#63635f;margin-top:8px}
+@media(max-width:600px){.statics-gallery{grid-template-columns:1fr;gap:28px}}
+
+article .project-next{display:flex;justify-content:flex-start;align-items:center;margin:48px 0 0}
+article .next-project-button{display:inline-block;max-width:100%;padding:13px 20px;border-radius:40px;background:#244cda;color:white;font-weight:600;text-align:center;text-decoration:none;line-height:1.4;overflow-wrap:anywhere}
+article .next-project-button:hover{background:#1838ab}
+article .next-project-button:focus-visible{outline:3px solid #142752;outline-offset:4px}
+
+.homelab-study .homelab-image{width:100%;height:auto;aspect-ratio:auto;margin:26px 0 34px;object-fit:contain}
+.homelab-study h2{margin-top:36px}
+
+.about-study .about-profile{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(22px,5vw,64px);margin:28px 0 42px}
+.about-study .about-copy p:first-child{margin-top:0}
+.about-study .about-copy .more{margin-top:22px;text-decoration:none}
+.about-study figure{margin:0;background:transparent}
+.about-study img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;margin:0;border-radius:12px}
+.about-study figcaption{margin:9px 0 0;color:#63635f;font-size:.95rem;line-height:1.4}
+.about-study h2{margin-top:40px}
+ .about-study .about-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(22px,4.5vw,55px);margin:34px 0 56px}
+.about-study .about-story.reverse figure{grid-column:1;grid-row:1}
+.about-study .about-story.reverse .about-story-copy{grid-column:2;grid-row:1}
+.about-study .about-story h3{font-size:clamp(1.5rem,2.5vw,2.15rem);margin:0;letter-spacing:-.035em;font-weight:500}
+.about-study .about-story p{margin:15px 0 0}
+.about-study .about-story figure{align-self:center}
+@media(max-width:700px){.about-study .about-profile,.about-study .about-story{grid-template-columns:1fr;gap:22px;margin-bottom:36px}.about-study .about-profile figure{max-width:460px}.about-study .about-story.reverse figure,.about-study .about-story.reverse .about-story-copy{grid-column:auto;grid-row:auto}}
+main a[href="asml/"] figure{background:#fff}
+main a[href="asml/"] img{object-fit:contain;padding:14%}
+article.asml-study .asml-cover{width:100%;height:auto;aspect-ratio:2.7;object-fit:contain;padding:clamp(32px,9vw,100px);background:#fff;border:1px solid #e3e2dd;margin:30px 0 38px}
+article.asml-study h2{margin-top:34px}
+</style>
+<header><a href="./"><img class="site-mark" src="logo/jh-black.svg" alt="" width="40" height="40">Jacque Hanlon</a><nav><a href="./">Home</a><a href="projects/">Projects</a><a href="about/">About</a><a href="resume/">Resume</a></nav><button id="menu-open" aria-label="Open navigation" aria-controls="mobile-panel" aria-expanded="false" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></header>
+<dialog id="mobile-panel" aria-label="Site navigation"><div>Jacque Hanlon<button id="menu-close" aria-label="Close navigation" autofocus><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div></dialog>
+<div id="page"></div>
+<footer>
+<div class="identity"><a href="./">Jacque Hanlon</a><a class="resume-link" href="resume.pdf?download" download>Download Resume</a></div>
+<div><h3>Pages</h3><a href="./">Home</a><a href="projects/">Projects</a><a href="about/">About</a><a href="resume/">Resume</a></div>
+<div><h3>Projects</h3><div id="project-links"></div></div>
+<div class="contact"><h3>Contact</h3><a href="mailto:jacqueehanlon@gmail.com">jacqueehanlon@gmail.com</a><a href="tel:+13022871001">302-287-1001</a><a href="https://www.linkedin.com/in/jacque-hanlon/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+</footer>
+<script>
+const $=s=>document.querySelector(s), slug='', esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const gallery=slug==='projects'
+const active=$('nav a[href="'+(['about','resume'].includes(slug)?slug+'/':slug?'projects/':'./')+'"]')
+active.className='active';active.setAttribute('aria-current','page')
+const panel=$('#mobile-panel'),menuOpen=$('#menu-open'),phone=matchMedia('(max-width:700px)')
+panel.append($('header>nav').cloneNode(true))
+menuOpen.onclick=()=>{if(phone.matches){panel.showModal();menuOpen.setAttribute('aria-expanded','true')}}
+$('#menu-close').onclick=()=>panel.close()
+panel.addEventListener('close',()=>menuOpen.setAttribute('aria-expanded','false'))
+panel.addEventListener('click',e=>{
+ if(e.target.closest('a')||(e.target===panel&&e.clientX<panel.getBoundingClientRect().left))panel.close()
+})
+phone.addEventListener('change',()=>{if(!phone.matches&&panel.open)panel.close()})
+const logos={matlab:'mat',python:'python',solidworks:'ds',simscale:'simscale','bambu studio':'bambu',arduino:'arduino','raspberry pi':'pi','microsoft excel':'excel','microsoft word':'word',excel:'excel',word:'word'}
+function skill(t){
+let icon=logos[t.toLowerCase()]
+return '<li>'+(typeof icon==='string'?'<img src="logo/'+icon+'.svg" alt="">':'<b aria-hidden="true">'+esc(t.slice(0,2))+'</b>')+esc(t)+'</li>'
+}
+const data={
+banner:['Jacque Hanlon','','Honors Mechanical Engineering Undergraduate & Robotics Master student at the University of Delaware'],
+skills:['Skills','','MATLAB\nPython\nSOLIDWORKS\nSimScale\nBambu Studio\nArduino\nRaspberry Pi\nMicrosoft Excel\nMicrosoft Word'],
+machine:['Automated Pill Bottle Filler and Sorter','Manufacturing automation & electronics','Our team designed and built an automated machine to orient pill bottles, fill them with exactly 30 pills and separate acceptable bottles from rejected ones. The system was designed to pass accepted bottles to another student team’s machine. The project received the Best Overall Design Award.',true],
+keyboard:['Split Wireless Keyboard','Electronics & ergonomics','I designed and built a custom split wireless keyboard, inspired by the compact TOTEM layout. My goal was to create an ergonomic, low-cost keyboard using my own mechanical design, hand-wired electronics and custom firmware.',true],
+homelab:['Local Hosted Server','Self-hosting & system administration','',true],
+statics:['Statics Bike','Mechanical design','',true],
+thermal:['Thermal Insulator','Heat transfer & simulation','',true],
+asml:['ASML Photolithography Subunit','Mechanical design & manufacturing','',true],
+printer:['CR-10S Rebuild','Additive manufacturing','I fitted my Creality CR-10S with a BTT SKR Mini E3 V3 board and a Raspberry Pi Zero 2 W running Klipper. A key challenge is keeping the printer running reliably through long prints while experimenting with speed.'],
+intro:['About Me','',"My name is Jacque. I'm a mechanical engineering student at the University of Delaware pursuing a master’s in robotics. I’m interested in manufacturing automation, robotics and additive manufacturing. Technology and design is an important part of who I am.\n\nOutside the workshop, I am the President of the University of Delaware Men's Crew team and a third-year Resident Assistant creating community and leading my peers."],
+about:['About me','',"I’m a senior Honors Mechanical Engineering major at the University of Delaware with a minor in Mathematics, graduating in May 2027. I’m also pursuing my master’s degree in Robotics at UD, with an anticipated graduation date of May 2028.\n\nI enjoy learning new things and meeting new people. In my free time, I explore engineering designs, particularly in robotics and additive manufacturing. I spend a lot of time tinkering with technology and thinking about how electronics and software can be integrated into mechanical design. Many of my projects start with something I use every day, from the keyboard on my desk to the 3D printer I rely on for prototypes.\n\nOutside of class, I am a third-year Resident Assistant. I host events for my community, support my residents, and serve as a local leader.\n\nI am also the President of the University of Delaware Men’s Crew team, where I lead over 60 athletes. As president, I am the primary point of contact for administrative matters and work closely with our executive board members, coaches, and university officials throughout the year. Each year, my team competes at the ACRA National Championship for collegiate club rowing.\n\nBalancing these responsibilities requires strong time management and organization. I strive to excel as a student, Resident Assistant, and team president while continuing to pursue my interests in engineering and technology."]}
+const thermalPair='<div class="thermal-pair"><img src="thermal-cad.jpg" alt="Exploded CAD model of the cylindrical housing and foam-lined lid"><img src="thermal-prototype.jpg" alt="Assembled wooden rings surrounding pink foam insulation"></div>'
+const keys=['machine','keyboard','thermal','statics','homelab','asml'],pic=k=>k==='asml'?'<img src="logo/asml.svg" alt="ASML logo">':k==='homelab'?'<img src="homelab-dashboard.webp" alt="TrueNAS server dashboard">':k==='statics'?'<img src="statics-cover.jpg" alt="Assembled plywood bicycle with two wheels">':k==='thermal'?thermalPair:'<img '+(k==='machine'?'class="machine-image" ':'')+'src="assets/'+k+'.jpg" alt="'+esc(data[k][0]).replaceAll('"','&quot;')+'">'
+function nextProject(k){
+ const next=keys[(keys.indexOf(k)+1)%keys.length]
+ return '<div class="project-next"><a class="next-project-button" href="'+next+'/">Next project · '+esc(data[next][0])+'</a></div>'
+}
+function draw(){
+$('#project-links').innerHTML=keys.map(k=>'<a href="'+k+'/">'+esc(data[k][0])+'</a>').join('')
+if(slug==='about'){
+ document.title=esc(data.about[0])+' — Jacque Hanlon'
+ const bio=esc(data.about[2]).split('\n').filter(t=>t.trim()),paragraphs=parts=>parts.map(t=>'<p>'+t+'</p>').join('')
+ $('#page').innerHTML=`<article class="about-study"><h1>${esc(data.about[0])}</h1>
+ <div class="about-profile"><div class="about-copy">${paragraphs(bio.slice(0,2))}<a class="more" href="projects/">Explore my work</a></div>
+ <figure><img src="about-awards.webp" alt="Engineering team wearing medals at a University of Delaware event" width="1000" height="1333"><figcaption>University of Delaware Engineering</figcaption></figure></div>
+ <h2>Beyond engineering</h2>
+ <div class="about-story reverse">
+ <div class="about-story-copy"><h3>Resident Assistant</h3>${paragraphs(bio.slice(2,3))}</div>
+ <figure><img src="about-campus.webp" alt="Group photo at a residence hall gathering" loading="lazy" width="1200" height="900"><figcaption>Campus life</figcaption></figure>
+ </div>
+ <div class="about-story">
+ <div class="about-story-copy"><h3>Men’s Crew</h3>${paragraphs(bio.slice(3,4))}</div>
+ <figure><img src="about-rowing-close.webp" alt="Close-up of rowers in a boat" loading="lazy" width="1200" height="800"></figure>
+ </div>
+ <div class="about-story reverse">
+ <div class="about-story-copy"><h3>Balancing my commitments</h3>${paragraphs(bio.slice(4))}</div>
+ <figure><img src="about-rowing-side.webp" alt="Rowing together on the water, seen from the side" loading="lazy" width="1200" height="800"></figure>
+ </div>
+ </article>`
+ return
+}
+if(slug==='asml'){
+ document.title=data.asml[0]+' — Jacque Hanlon'
+ $('#page').innerHTML=`<article class="asml-study"><h1>${esc(data.asml[0])}</h1>
+ <p>I worked with a team of University of Delaware engineering students to design a subunit of an ASML photolithography machine. Our goal was to develop a more reliable and cost-effective machine.</p>
+ <img class="asml-cover" src="logo/asml.svg" alt="ASML logo" width="1065" height="300">
+ <h2>Industry collaboration &amp; design</h2>
+ <p>Throughout the semester, we collaborated with multiple engineers at ASML who helped guide our work and provided technical feedback on our designs. The project challenged us to work effectively as a team, design for manufacturing, integrate electronics with mechanical systems, and meet strict design targets.</p>
+ <h2>Testing &amp; design showcase</h2>
+ <p>At the end of the semester, we tested our machine and presented it at the University of Delaware’s annual Design Showcase. The experience brought together technical design, manufacturing, electronics integration, and teamwork in an industry-guided engineering project.</p>
+ ${nextProject(slug)}</article>`
+ return
+}
+if(slug==='homelab'){
+ document.title='Local Hosted Server — Jacque Hanlon'
+ $('#page').innerHTML=`<article class="homelab-study"><h1>Local Hosted Server</h1>
+ <p>I built and administer a local TrueNAS server to centralize my data, host applications, and run virtual machines. I use Cloudflare’s services to access the server remotely, allowing me to work with my hosted resources when I am away from home.</p>
+ <img class="homelab-image" src="homelab-dashboard.webp" alt="TrueNAS dashboard showing system monitoring and storage tools">
+ <h2>Self-hosted photo backup</h2>
+ <p>I host Immich to back up my photos and maintain a centralized photo library that I can access across my devices.</p>
+ <img class="homelab-image" src="homelab-immich.webp" alt="Immich photo management interface on desktop and mobile" loading="lazy">
+ <h2>Linux virtual machines</h2>
+ <p>The server runs multiple Linux virtual machines for different purposes, including a remotely accessible environment for working with ROS 2. This gives me a dedicated robotics development environment without needing a separate physical computer.</p>
+ <img class="homelab-image" src="homelab-linux.webp" alt="Linux Mint desktop interface" loading="lazy">
+ <h2>Network storage</h2>
+ <p>I also use the server as network-attached storage, providing a central location for sharing and accessing files across my devices.</p>
+ ${nextProject(slug)}</article>`
+ return
+}
+if(slug==='statics'){
+ document.title='Statics Bike — Jacque Hanlon'
+ $('#page').innerHTML=`<article class="statics-study"><h1>Statics Bike</h1>
+ <p>The goal of this project was to apply the principles of statics to the design and construction of a wooden pedal bike that would then be raced against bikes built by other teams.</p>
+ <img class="statics-cover" src="statics-cover.jpg" alt="Assembled plywood bicycle with two wheels">
+ <h2>Design &amp; benchmarking</h2>
+ <p>My team took measurements and established design benchmarks using conventional bicycles and similar wooden bikes. I was responsible for creating the CAD model of our bike, translating our research and design requirements into a complete assembly.</p>
+ <h2>Structural validation</h2>
+ <p>We validated our design by applying statics calculations to determine the loads carried by each structural member of the bike. These calculations helped us assess the design before manufacturing.</p>
+ <h2>Manufacturing &amp; racing</h2>
+ <p>After validating the design, we manufactured the wooden components and assembled the bike. The completed bike was then raced against the other teams’ designs.</p>
+ <div class="statics-gallery"><figure><img src="statics-build.jpg" alt="Wooden bicycle frame on the workshop bench" loading="lazy"><figcaption>Frame assembly</figcaption></figure><figure><img src="statics-event.jpg" alt="Students lined up outdoors with their wooden bicycles" loading="lazy"><figcaption>Bicycle project lineup</figcaption></figure></div>
+ ${nextProject(slug)}</article>`
+ return
+}
+if(slug==='thermal'){
+ document.title=data.thermal[0]+' — Jacque Hanlon'
+ $('#page').innerHTML=`<article class="thermal-study">
+ <h1>Thermal Insulator</h1>
+ <p>Jacque Hanlon &amp; Connor Sullivan</p>
+ <p>To practice designing and simulating for heat transfer, my partner and I were tasked with creating an enclosure and simulating the heat transfer over a period of time. The enclosure surrounded a small, graduated cylinder of water heated to a known temperature. The resulting design was put in SimScale and tested against it's real world counterpart.</p>
+ ${thermalPair}<small class="machine-caption">The CAD assembly and the finished prototype with its lid lifted.</small>
+ <h2>From a box to a cylinder</h2>
+ <p>Our first sketch put a foam sleeve inside a wooden box. Switching to a cylinder gave us an even air gap around the foam and made the heat flow easier to model. We laser-cut half-inch ring segments from scrap wood, aligned them with dowels and stacked them around the foam. A small hole in the lid let us measure the water temperature without opening the enclosure.</p>
+ <div class="thermal-model"><div><h2>Modeling the heat loss</h2>
+ <p>We used the cylinder’s symmetry to simulate just one quarter of the enclosure in SimScale. We modeled the water and trapped air as stationary regions, allowed heat to escape through the top and sides, and assumed no heat flowed through the base into the table.</p></div>
+ <img src="thermal-model.png" alt="SimScale quarter model showing the water, foam, air gap and wooden shell" loading="lazy"></div>
+ <h2>Testing the prediction</h2>
+ <p>We placed a thermocouple in the water and compared its readings with a virtual probe at the center of the model. The water started at 77.25 °C. After an hour, we measured 67.50 °C and the model predicted 67.57 °C.</p>
+ <p>The final difference of 0.07 °C was smaller than the thermocouple’s 0.25 °C measurement increment. Across all 828 paired readings, the root mean square error was <strong>0.44 °C</strong>.</p>
+ <img class="results-chart" src="thermal-results.png" alt="Measured and simulated water temperatures follow similar cooling curves over 3,600 seconds, ending near 67.5 °C." loading="lazy">
+ ${nextProject(slug)}</article>`
+ return
+}
+if(slug==='resume'){
+document.title='Resume'
+$('#page').innerHTML=`<div class="pdf"><section><h1>Resume</h1><div class="actions"><a class="download" href="resume.pdf?download" download>Download PDF</a></div></section><img src="resume.png" alt="Jacque Hanlon’s Fall 2026 resume. The original document is available via Download PDF."></div>`
+return
+}
+let d=keys.includes(slug)||slug==='about'?data[slug]:null,about=slug==='about'
+document.title=(d?d[0]:gallery?'Projects':'Home')+' — Jacque Hanlon'
+$('#page').innerHTML=d?'<article><h1>'+esc(d[0])+'</h1>'+(about?'':'<p>'+d[1]+'</p>'+pic(slug)+(d[3]||slug==='keyboard'?'':'<small>Concept image</small>'))+esc(d[2]).split('\n').map(t=>'<p>'+t+'</p>').join('')+(slug==='keyboard'?'<div class="keyboard-detail"><h2>Mechanical design &amp; prototyping</h2><p>I based the key layout on the TOTEM keyboard, adapting it to include an extra key. I created the entire housing from scratch in SOLIDWORKS, designing it specifically for fused deposition modeling (FDM) 3D printing. The housing went through multiple design iterations to refine the design for manufacturing.</p><h2>Hand-wired electronics &amp; firmware</h2><p>I wired the key switches by hand and used a Pro Micro as the controller. I configured ZMK firmware to enable wireless communication between the two keyboard halves and with the computer. Throughout the project, I selected materials, manufacturing methods and electronic components with the goal of minimizing cost.</p><img src="keyboard-wiring.jpeg" alt="Underside of the 3D-printed keyboard housing showing hand-wired key switches and soldering tools on a workbench" loading="lazy" width="1280" height="960"><small class="machine-caption">Hand-wiring the switches inside the custom 3D-printed housing.</small><h2>Daily use &amp; ergonomics</h2><p>The finished keyboard is now my daily driver. The split layout reduces strain on my hands by allowing me to position each half independently for a more comfortable typing position. Its wireless design also gives me greater flexibility to rearrange my workspace and move the keyboard halves around my desk as needed.</p></div>':'')+(slug==='machine'?'<div class="machine-electronics"><h2>My role: Rejection systems</h2><p>I was part of the subteam responsible for designing and implementing the bottle rejection systems. We used an infrared (IR) distance sensor to verify that each bottle was correctly oriented before filling. After the pills were dispensed, a strain gauge measured the weight of the filled bottle to check that it contained the correct amount of pills. These two checks determined whether a bottle should be accepted or rejected.</p><img class="machine-image" src="machine-rejection.jpeg" alt="Infrared distance sensor mounted above a pill bottle at the orientation check station" loading="lazy"><small class="machine-caption">IR distance sensor used to check bottle orientation before filling.</small></div><div class="machine-electronics"><h2>Electronics &amp; control</h2><p>I created a custom electronics panel with stepper motor drivers, sensors and manual operator controls to make modifications and troubleshooting easier.</p><img class="machine-image" src="machine-electronics.jpeg" alt="Custom electronics panel with four stepper motor drivers, wiring, controller and manual push buttons" loading="lazy"><small class="machine-caption">Custom electronics panel and manual operator controls.</small></div><div class="machine-demo"><h2>Final functioning machine</h2><p>This video shows the completed machine in operation. Bottles enter from the top and rotate through the system, where each bottle is oriented using a purely mechanical method. An IR distance sensor then checks its orientation before the bottle is filled with 30 pills. A strain gauge measures the weight of the filled bottle to verify the fill amount. Finally, the bottles travel out on a conveyor belt, where those flagged during either inspection are rejected and the remaining bottles are accepted and exit the machine.</p><video controls playsinline preload="metadata" poster="machine-demo-poster.jpg" width="720" height="1280" aria-label="Video of the final functioning automated pill bottle filler and sorter"><source src="machine-demo.mp4" type="video/mp4">Your browser does not support embedded video. <a href="machine-demo.mp4">Watch the machine demonstration.</a></video></div>':'')+(about?'<br><br><a href="projects/">Explore my work</a>':nextProject(slug))+'</article>':
+(gallery?`<section><h1>All <i>Projects</i></h1><aside><button aria-label="Grid view"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M2 2h7v7H2zM11 2h7v7h-7zM2 11h7v7H2zM11 11h7v7h-7z"/></svg></button><button aria-label="List view"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="2"><path d="M1 4h18M1 10h18M1 16h18"/></svg></button></aside></section>`:`<div class="hero">
+<div><h1>${esc(data.banner[0])}</h1><p>${esc(data.banner[2])}</p><div class="hero-links"><a class="view-projects" href="projects/">View projects</a><a href="about/">About me</a></div></div>
+<img class="rowing" src="rowing.jpg" alt="A rower in blue and gold on the water alongside another crew." width="2048" height="1365"><div class="portrait-frame"><img class="headshot" src="assets/banner.webp" width="847" height="1269" alt="Jacque Hanlon"></div></div>
+<div class="skills" role="region" aria-label="Skills"><div class="reel"><div class="track"></div></div></div>
+<section class="intro" aria-labelledby="intro-title"><div><h2 id="intro-title">${data.intro[0]==='About Me'?'About <i>Me</i>':esc(data.intro[0])}</h2><p>${esc(data.intro[2])}</p><a class="more" href="about/">Learn more about me in my full bio.</a></div><img src="about-team.jpeg" width="1536" height="2048" alt="Jacque Hanlon and his team holding certificates" loading="lazy"></section>
+<section><h2>Featured <i>Projects</i></h2><a class="more" href="projects/">View all projects</a></section>`)+(gallery?'<main>':'<main class="featured">')+(gallery?keys:['machine','keyboard','asml']).map(k=>'<a href="'+k+'/"><figure>'+pic(k)+'</figure><div><h2>'+esc(data[k][0])+'</h2><span>'+data[k][1]+'</span></div></a>').join('')+'</main>'+(gallery?'':`
+<section class="technical" aria-labelledby="technical-title">
+<h2 id="technical-title">Technical <i>Skills</i></h2>
+<div class="skill-groups">
+<div><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M24 3 44 14 24 25 4 14Z M4 14v21l20 11 20-11V14 M24 25v21 M14 9l20 11v10l-10 6 M14 9v10l10 6"/></svg><h3>Design &amp; CAD</h3><p>I designed the case for my split wireless keyboard around the strengths and limitations of FDM 3D printing.</p><ul><li>Mechanical Design</li><li>SolidWorks</li><li>Fusion 360</li><li>Onshape</li><li>SimScale</li></ul></div>
+<div><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 43h38 M9 39v-7h30v7 M12 36h24 M15 5h18v11H15z M10 10h5m18 0h5 M19 16v5l5 5 5-5v-5 M24 26v3 M20 10h8"/></svg><h3>Manufacturing</h3><p>During my internship at Tritek, I diagnosed and tuned industrial 3D printers for production, milled parts and assembled mechanical systems for customer machines.</p><ul><li>Additive Manufacturing</li><li>Milling</li><li>Lathe Operation</li><li>Laser Cutting</li></ul></div>
+<div><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M11 11h26v26H11Z M16 4v7m8-7v7m8-7v7M16 37v7m8-7v7m8-7v7M4 16h7m-7 8h7m-7 8h7m26-16h7m-7 8h7m-7 8h7 M20 20l-4 4 4 4m8-8 4 4-4 4m-3-10-2 12"/></svg><h3>Electronics &amp; Programming</h3><p>I built a control panel with stepper motors and sensors for an automated bottle filler and sorter. The project won the Best Overall Design Award.</p><ul><li>Electronics</li><li>Arduino</li><li>MATLAB</li><li>Python</li><li>Soldering</li></ul></div>
+<div><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M17 14a7 7 0 1 0 14 0 7 7 0 1 0-14 0 M11 41v-3a13 12 0 0 1 26 0v3 M11 11a6 6 0 0 0 0 12 M37 11a6 6 0 0 1 0 12 M3 38v-2a9 9 0 0 1 7-9 M45 38v-2a9 9 0 0 0-7-9"/></svg><h3>Leadership &amp; Communication</h3><p>I lead more than 60 athletes as president of Delaware Men’s Crew. At Tritek, I wrote guides for setting up and troubleshooting industrial 3D printers.</p><ul><li>Problem Solving</li><li>Leadership</li><li>Technical Writing</li></ul></div>
+</div></section>`)
+if($('.track')){
+let items=data.skills[2].split(/[,\n]/).map(t=>t.trim()).filter(Boolean)
+if(!items.some(t=>t.toLowerCase()==='bambu studio')){
+const i=items.findIndex(t=>t.toLowerCase()==='solidworks')
+items.splice(i<0?items.length:i+1,0,'Bambu Studio')
+}
+if(!items.some(t=>t.toLowerCase()==='simscale')){
+ const i=items.findIndex(t=>t.toLowerCase()==='solidworks')
+ items.splice(i<0?items.length:i+1,0,'SimScale')
+}
+let row=items.map(skill).join('')
+let count=Math.ceil(6/Math.max(items.length,1))
+let unit='<ul>'+row+'</ul>' + ('<ul aria-hidden="true">'+row+'</ul>').repeat(count-1)
+$('.track').innerHTML=unit+unit.replace('<ul>','<ul aria-hidden="true">')
+$('.track').style.setProperty('--speed',Math.max(1,items.length*count*8)+'s')
+}
+if(gallery){let bs=document.querySelectorAll('aside button');bs.forEach((b,i)=>b.onclick=()=>{sessionStorage.view=i;$('main').className=i?'list':'';bs.forEach(x=>{x.className=x===b?'on':'';x.setAttribute('aria-pressed',x===b)})});bs[+sessionStorage.view||0].click()}
+}
+draw()
+</script></html>
